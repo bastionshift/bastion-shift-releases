@@ -35,4 +35,4 @@ You can also update by hand: download the latest release and replace your `Basti
 
 ## Requirements
 
-Windows 10 or 11, 64-bit.
+Windows, 64-bit. Developed and tested on Windows 11.
