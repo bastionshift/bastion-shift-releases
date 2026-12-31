@@ -17,7 +17,7 @@ Please do not download the game files from the releases page by hand. The launch
 Each launcher file has a matching `.sha256` file. To check your download in PowerShell, run this from the folder where you saved it, with the name of your file:
 
 ```powershell
-(Get-FileHash .\BastionShift-1.5.0-online-setup.exe -Algorithm SHA256).Hash.ToLower()
+(Get-FileHash .\BastionShiftLauncher.exe -Algorithm SHA256).Hash.ToLower()
 ```
 
 The result must match the hash in the `.sha256` file of the same [launcher release](../../releases). If it does not, delete the file and download it again.
