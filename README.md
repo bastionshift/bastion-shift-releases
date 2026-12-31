@@ -4,35 +4,30 @@
 
 Bastion Shift is a siege simulator for Windows where the castle stays in play when it changes hands. Guild wars, bots, a living fief and troop command, all on the same clock.
 
-This repository hosts the official Windows downloads. The game is in early development, so builds change quickly. News and screenshots live at [bastionshift.com](https://bastionshift.com).
+This repository hosts the official Windows files. The game is in early development, so builds change quickly. News and screenshots live at [bastionshift.com](https://bastionshift.com).
 
 ## Download
 
-1. Open the [latest release](../../releases/latest).
-2. Download `BastionShift.zip` (smaller) or `BastionShift.exe`.
-3. If you downloaded the zip, extract it, then run `BastionShift.exe`.
+Get the launcher from [bastionshift.com/online](https://bastionshift.com/online). It downloads the current version of the game, checks it and keeps it up to date.
 
-There is no installer. Nothing else needs to be set up.
+Please do not download the game files from the releases page by hand. The launcher needs them there, but they are not meant to be opened on their own, and older versions are no longer supported.
 
-## Verify your download
+## Verify the launcher
 
-Every file has a matching `.sha256` file next to it (`BastionShift.zip.sha256`, `BastionShift.exe.sha256`). Each one holds the expected SHA-256 hash, followed by the file name.
-
-To check a download in PowerShell, run this from the folder where you saved the files:
+Each launcher file has a matching `.sha256` file. To check your download in PowerShell, run this from the folder where you saved it, with the name of your file:
 
 ```powershell
-(Get-FileHash .\BastionShift.zip -Algorithm SHA256).Hash.ToLower()
-Get-Content .\BastionShift.zip.sha256
+(Get-FileHash .\BastionShift-1.5.0-online-setup.exe -Algorithm SHA256).Hash.ToLower()
 ```
 
-The hash printed by the first command must match the hash at the start of the line printed by the second. If it does not, delete the file and download it again. Use `BastionShift.exe` instead of `BastionShift.zip` in both commands if that is the file you downloaded.
-
-## Update
-
-From the title screen, choose **Check for updates**. The game looks up the latest release, downloads it, verifies its SHA-256 hash and restarts on the new version.
-
-You can also update by hand: download the latest release and replace your `BastionShift.exe` with the new one.
+The result must match the hash in the `.sha256` file of the same [launcher release](../../releases). If it does not, delete the file and download it again.
 
 ## Requirements
 
 Windows, 64-bit. Developed and tested on Windows 11.
+
+## Rights
+
+© 2026 Bastion Shift. All rights reserved. Hosting the files here does not give permission to copy, redistribute or modify them. The rules for the test version, and how rights holders can contact us, are at [bastionshift.com/terms](https://bastionshift.com/terms).
+
+The game uses the Godot Engine and other third-party components, each under its own license.
